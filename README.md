@@ -8,8 +8,6 @@ ZipKit is an Objective-C framework for reading and writing Zip archives in macOS
 * optionally, resource forks in a manner compatible with macOS's Archive Utility (in the macOS targets only);
 * clean interruption, so archiving can be cancelled by the invoking object (e.g., a NSOperation or NSThread).
 
-It was developed by [Karl Moskowski](https://mstdn.ca/@kolpanic) and released under the BSD license. If you find ZipKit to be useful, please let me know.
-
 ### Requirements
 
 ZipKit requires Xcode 4.6 or higher. It works on OS X 10.8 Mountain Lion, and iOS 6.0 or higher. (If you're using older versions, make sure you `git checkout 1.0.0`. The project at that tag supports garbage collection and manual memory management.) The Xcode project contains three targets: a macOS framework, a macOS static library, and an iOS static library.
@@ -29,7 +27,7 @@ Open `ZipKit.xcworkspace` in Xcode and see the included Demo Projects for guidan
 
 ### License
 
-ZipKit is released under the BSD license. It's in COPYING.TXT in the project. Acknowledge ZipKit (and other FOSS projects you use) in your app's About or Settings view or window. (If your iOS app doesn't have either, you can add a Settings Bundle; see the ZipKit Touch demo.)
+ZipKit is released under the [BSD Zero Clause License](LICENSE.md). 
 
 ### Credits
 
